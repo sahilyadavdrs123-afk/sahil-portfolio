@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahil Yadav | Future IITian</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#020617,#0f172a,#1e1b4b);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+
+header h1{
+    font-size:60px;
+}
+
+header p{
+    font-size:23px;
+    margin-top:10px;
+}
+
+.quote{
+    margin-top:20px;
+    font-size:22px;
+    font-style:italic;
+}
+
+.clock{
+    margin-top:20px;
+    font-size:50px;
+    color:#22c55e;
+    font-weight:bold;
+}
+
+.btns{
+    margin-top:30px;
+}
+
+.btns a{
+    text-decoration:none;
+    color:white;
+    background:#111827;
+    padding:12px 25px;
+    border-radius:10px;
+    margin:8px;
+    display:inline-block;
+    transition:.3s;
+}
+
+.btns a:hover{
+    background:#0ea5e9;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section{
+    margin:35px 0;
+    padding:30px;
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.section:hover{
+    transform:translateY(-5px);
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+ul li{
+    margin:10px 0;
+}
+
+.progress{
+    width:100%;
+    background:#374151;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:8px;
+}
+
+.bar{
+    height:20px;
+    text-align:center;
+    color:white;
+    font-size:12px;
+    line-height:20px;
+}
+
+.maths{
+    width:70%;
+    background:#22c55e;
+}
+
+.physics{
+    width:60%;
+    background:#3b82f6;
+}
+
+.chem{
+    width:45%;
+    background:#f97316;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+}
+
+.counter{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.box{
+    background:#111827;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+}
+
+.box span{
+    font-size:35px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    background:black;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:40px;
+}
+
+.clock{
+    font-size:35px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>🚀 Sahil Yadav</h1>
+
+<p>
+JEE Advanced Aspirant • Future IITian • AI Learner • Web Developer
+</p>
+
+<div class="quote">
+"Question nahi ban raha? Chalo dekhte hain isko kaise todna hai."
+</div>
+
+<div class="clock" id="clock"></div>
+
+<div class="btns">
+<a href="#dream">Dream</a>
+<a href="#journey">Journey</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+
+</header>
+
+<div class="container">
+
+<section class="section" id="dream">
+
+<h2>🏆 My Dream</h2>
+
+<p>
+My goal is to secure a Top-100 rank in JEE Advanced and pursue
+Computer Science Engineering at IIT. I want to become highly skilled
+in Mathematics, Artificial Intelligence, and Technology.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>👋 About Me</h2>
+
+<p>
+Hello! I am Sahil Yadav, a Class 11 student and JEE aspirant.
+Along with JEE preparation, I am learning Web Development and
+Artificial Intelligence to build exciting projects in the future.
+</p>
+
+</section>
+
+<section class="section" id="journey">
+
+<h2>📚 JEE Journey Progress</h2>
+
+<h3>Mathematics</h3>
+<div class="progress">
+<div class="bar maths">70%</div>
+</div>
+
+<br>
+
+<h3>Physics</h3>
+<div class="progress">
+<div class="bar physics">60%</div>
+</div>
+
+<br>
+
+<h3>Chemistry</h3>
+<div class="progress">
+<div class="bar chem">45%</div>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>✅ Completed Chapters</h2>
+
+<ul>
+<li>Basic Mathematics</li>
+<li>Quadratic Equations</li>
+<li>Sequence & Series</li>
+<li>Binomial Theorem</li>
+<li>Permutations & Combinations</li>
+</ul>
+
+</section>
+
+<section class="section">
+
+<h2>📖 Current Chapters</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Maths</h3>
+<p>Straight Lines</p>
+</div>
+
+<div class="card">
+<h3>Physics</h3>
+<p>Centre of Mass</p>
+</div>
+
+<div class="card">
+<h3>Chemistry</h3>
+<p>Ionic Equilibrium</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="skills">
+
+<h2>💻 Skills I'm Learning</h2>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Artificial Intelligence</li>
+<li>Problem Solving</li>
+<li>JEE Advanced Preparation</li>
+</ul>
+
+</section>
+
+<section class="section">
+
+<h2>🌟 Achievement Board</h2>
+
+<ul>
+<li>✅ Built My First Website</li>
+<li>✅ Started AI Learning</li>
+<li>✅ Started Regular DPP Practice</li>
+<li>🔥 Future IITian</li>
+</ul>
+
+</section>
+
+<section class="section">
+
+<h2>🎵 Beyond Studies</h2>
+
+<ul>
+<li>Love Mathematics</li>
+<li>Enjoy Singing</li>
+<li>Interested in AI</li>
+<li>Learning Web Development</li>
+<li>Passionate About Technology</li>
+</ul>
+
+</section>
+
+<section class="section">
+
+<h2>⏳ Countdown To JEE 2028</h2>
+
+<div class="counter">
+
+<div class="box">
+<span id="days">0</span>
+<p>Days</p>
+</div>
+
+<div class="box">
+<span id="hours">0</span>
+<p>Hours</p>
+</div>
+
+<div class="box">
+<span id="minutes">0</span>
+<p>Minutes</p>
+</div>
+
+<div class="box">
+<span id="seconds">0</span>
+<p>Seconds</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>💻 My Laptop</h2>
+
+<ul>
+<li>ASUS VivoBook 15</li>
+<li>Intel Core i3</li>
+<li>8GB RAM</li>
+<li>Windows 11</li>
+</ul>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>📞 Contact</h2>
+
+<p>Name: Sahil Yadav</p>
+<p>Future IITian 🚀</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<h3>Made with ❤️ by Sahil Yadav</h3>
+
+<p>Future IITian | AI Developer | Math Lover</p>
+
+</footer>
+
+<script>
+
+function updateClock(){
+
+let now=new Date();
+
+let h=String(now.getHours()).padStart(2,'0');
+let m=String(now.getMinutes()).padStart(2,'0');
+let s=String(now.getSeconds()).padStart(2,'0');
+
+document.getElementById("clock").innerHTML=
+h+":"+m+":"+s;
+
+}
+
+setInterval(updateClock,1000);
+updateClock();
+
+
+const targetDate=new Date("May 20, 2028 00:00:00").getTime();
+
+setInterval(()=>{
+
+const now=new Date().getTime();
+
+const gap=targetDate-now;
+
+const days=Math.floor(gap/(1000*60*60*24));
+const hours=Math.floor((gap%(1000*60*60*24))/(1000*60*60));
+const minutes=Math.floor((gap%(1000*60*60))/(1000*60));
+const seconds=Math.floor((gap%(1000*60))/1000);
+
+document.getElementById("days").innerHTML=days;
+document.getElementById("hours").innerHTML=hours;
+document.getElementById("minutes").innerHTML=minutes;
+document.getElementById("seconds").innerHTML=seconds;
+
+},1000);
+
+</script>
+
+</body>
+</html>
